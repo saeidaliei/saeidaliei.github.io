@@ -20,10 +20,9 @@ The proposal, in one sentence:
 > Talking, as opposed to merely being correlated, shows up as influence that
 > survives an intervention.**
 
-Each part has a small formal piece and, where I could, a toy that runs. The toys
+Each part has a small formal piece and, a toy that runs. The toys
 are random linear maps and random point clouds, not minds, so they show what is
-possible for such a structure and not what people do. Two of the three results I
-care most about are fragile, and I say which.
+possible for such a structure and not what people do. Two of the three results are fragile:
 
 This post is about the structural preconditions of talking, not about language: 
 it says nothing about syntax, word meaning, implicature or deception, 
@@ -60,7 +59,7 @@ read in that form, and an identification
 
 Then the only thing A can tell B about its state is its **restriction** to the
 interface, \$\omega_A|_{\mathcal{N}_A}\$. Everything about \$\omega_A\$ outside
-\$\mathcal{N}_A\$ is invisible to B. This is the exact form of what I called the
+\$\mathcal{N}_A\$ is invisible to B. This is the exact form of what was called the
 transfer obstruction in the conversation behind this series: states pull back
 along morphisms, so only the image of one system's structure is transmissible
 *(derived)*.
@@ -82,8 +81,8 @@ The reading, as a conjecture:
 > modular flow.** 
 
 Read plainly: the part of a mind that can be handed over cleanly is the part that
-its own clock leaves alone. I do not know whether real interfaces (speech, gesture,
-writing) have this property. It is a way of saying that "what can be shared" and
+its own clock leaves alone. Whether real interfaces (speech, gesture,
+writing) have this property is not known. It is a way of saying that "what can be shared" and
 "what is stable under a mind's own time" may be the same thing, and it is a place
 where the framework could fail.
 
@@ -106,10 +105,10 @@ descent on the disagreement, in which A sees only the \$k\$-vector \$F_B x_B\$ t
 B expresses and B sees only \$F_A x_A\$. This is the setting of Hansen and Ghrist's
 opinion dynamics on discourse sheaves, where private opinions are selectively
 expressed through linear maps and diffusion drives the network to a harmonic
-state[^3]. Nothing in this section is new mathematics. What I add is
+state[^3]. Nothing in this section is new mathematics. What was added is
 the reading of the vertices as minds with modular time, which is a conjecture.
 
-I ran the two-mind case (`sheaf_dialogue.py`, \$ d_A=6 \$, \$ d_B=5 \$, random maps).
+The two-mind case was ran (`sheaf_dialogue.py`, \$ d_A=6 \$, \$ d_B=5 \$, random maps).
 The agreement constraint involves only \$k\$ numbers, so the rest stays private:
 
 | interface size \$k\$ | private dimensions left (A + B) | steps to 1e-6 agreement |
@@ -122,8 +121,8 @@ The agreement constraint involves only \$k\$ numbers, so the rest stays private:
 
 The step counts depend on the random maps and show no trend. What matters is the
 other check. Over the whole dialogue, A's state never changes inside its private
-subspace (the change is at most \$10^{-15}\$). If I perturb A's private part, B's
-final state moves by at most \$3\times10^{-15}\$. If I perturb A's interface part,
+subspace (the change is at most \$10^{-15}\$). If A's private part is perturbed, B's
+final state moves by at most \$3\times10^{-15}\$. If A's interface part is perturbed,
 it moves by between 0.12 and 0.92. B's final state depends on A's initial state
 **only through what A expresses**. That is the transfer obstruction, made
 numerical.
@@ -150,8 +149,8 @@ around and comes back to its sender comes back turned by the chord
 
 It also has the same shape as the central postulate of this series. In the sheaf
 language, contextuality is an obstruction to a global section[^4], and here
-miscommunication around a loop is an obstruction to a global story. I do not
-claim they are the same phenomenon. I note that the same mathematics describes
+miscommunication around a loop is an obstruction to a global story. It is not not
+claimed they are the same phenomenon. It was noted that the same mathematics describes
 both.
 
 ## 4. No dictionary: sharing structure, not labels
@@ -194,7 +193,7 @@ together), a Procrustes fit from those anchors is better than the label-free rou
 At noise 0.10 with the warp, three anchors give 0.91 ± 0.19, four give 0.98 ± 0.03,
 and eight give 0.97 ± 0.03, against 0.84 ± 0.27 for label-free alignment. Two
 anchors are not enough, because a rotation in three dimensions needs three. 
-I borrow the name *joint attention* from developmental
+The name *joint attention* from developmental is borrowed
 psychology, but this is a statement about a toy, not about how children learn.
 
 Does the real world look like this? There are signs it does and a warning that it
@@ -209,13 +208,13 @@ does not.
   be asymmetric and can violate the triangle inequality[^7]. My toy
   uses symmetric distances, so it cannot capture that. Models that represent items
   as subspaces of different dimension give asymmetry naturally, and are close to the
-  language of this series, but I have not built that version. It is an open
+  language of this series, but that version is not yet been built. It is an open
   problem for this section.
 
 What cannot be shared at all is the instance. The structure of a quality space can
 be aligned. The "what it is like", if there is such a thing beyond structure, is
-exactly what the transfer obstruction says cannot cross. I take no side on whether
-there is a remainder beyond structure.
+exactly what the transfer obstruction says cannot cross. On whether
+there is a remainder beyond structure, no side is taken.
 
 ## 5. Talking without a common clock
 
@@ -237,17 +236,17 @@ activity ran *ahead* of the speaker's, and more anticipatory coupling went with
 better comprehension (r = 0.75 over 11 listeners)[^10]. The authors separate this from the trivial case in which both people
 simply hear the same sounds, which should produce synchrony without delay.
 
-The reading, which I label a conjecture because nothing here tests it:
+The reading, which is  labeled as a conjecture because nothing here tests it:
 
 > **The part of each mind's information clock that the conversation drives advances
 > at the rate of information exchanged through the interface, and locking
 > between the two is what the coupling measures.** *(conjecture)*
 
-I did not model clock locking in the toys. This is the thinnest part of the post.
+Clock locking in the toys is not modelled. This is the thinnest part of the post.
 
 ## 6. Correlation is not talking
 
-Obstacle 4 is the one that sounds easiest and is hardest. I tried a simple version
+Obstacle 4 is the one that sounds easiest and is hardest. A simple version was tried 
 earlier in this series (`pair_coupling.py`): two minds that respond to a hidden
 shared context, then with weak classical coupling, then with learned coupling.
 
@@ -262,7 +261,7 @@ diagnostic, conditioning on the present value of the shared context, left 0.75
 for the shared-cause-only case, so it failed. Only the **intervention** separates
 the cases: kick A privately and see whether B moves.
 
-So I would define talking this way: a channel along which one mind's operations
+So talking is defined this way: a channel along which one mind's operations
 disturb the other's state, confirmed by an intervention that does not touch the
 shared cause. That is also why brain-to-brain synchrony alone is weak evidence of
 communication, and why the delayed and anticipatory structure in the speaker–
@@ -292,12 +291,12 @@ What talking does, on this picture, is change each mind through its own interfac
 and leave each mind's modular time its own. The pair is not a bigger mind. It
 would become one only if the shared interface grew until the private parts mattered
 little. My guess is that this is what a very close bond is: a shared subalgebra
-that has grown, with the two clocks locked *(conjecture)*. I say it as a guess
-because I have no way to test it with these toys.
+that has grown, with the two clocks locked *(conjecture)*. It has been said as a guess
+because there is no way to test it with these toys.
 
 ## 8. What would count as evidence, and what this cannot handle
 
-Three predictions I would be willing to see fail.
+Three predictions would be willing to see fail.
 
 - **Alignment predicts understanding.** The label-free alignment score between two
   people's similarity structures should predict how well they do in a referential
@@ -318,7 +317,7 @@ And these are the things the account cannot yet handle.
 - **Non-metric similarity.** Asymmetric similarity and violations of the triangle
   inequality (section 4).
 - **Timing mechanics.** Why turn-taking gaps are what they are, and the
-  proportional growth of timing error with duration: I have no account of either.
+  proportional growth of timing error with duration: No account of either does exist.
 - **Language.** Syntax, compositionality, pragmatics and deception. Hansen and
   Ghrist's model includes agents that "learn to lie" to reach agreement; my toy
   has only honest agents.
