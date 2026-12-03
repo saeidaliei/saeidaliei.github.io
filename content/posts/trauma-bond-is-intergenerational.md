@@ -68,4 +68,4 @@ Looking back, the hardest pill to swallow isn't realizing how deeply someone els
 the moments where I caught myself wanting to hand that exact same pain to someone innocent just to feel like 
 I wasn't the weak one anymore. Seeing that impulse clearly was the turning point. 
 Once you recognize the urge to pass the poison along, you finally have a choice: 
-keep the cycle alive in someone else's life, or let it end with you.
+keep the cycle alive in someone else's life, or **let it end with you.**
