@@ -1,6 +1,6 @@
 ---
 title: "Error Correction in the Brain: What Is Protected, Against What, and What a Mind's Own State Adds"
-date: 2026-12-03
+date: 2026-12-03T10:00:00Z
 ---
 
 Neurons are unreliable. Spikes are stochastic, synapses turn over, and the

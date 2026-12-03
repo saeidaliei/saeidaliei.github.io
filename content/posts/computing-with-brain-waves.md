@@ -1,6 +1,6 @@
 ---
 title: "Computing with Brain Waves and What Superposition Does"
-date: 2026-12-03
+date: 2026-12-03T08:00:00Z
 ---
 
 Cortical activity is rhythmic, and the rhythms superpose: the field at any

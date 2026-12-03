@@ -17,7 +17,7 @@ removes the worst case, and with it the argument that reasoning and records
 would be unreliable. It does not remove the milder case. Fluctuations with a
 local true history cost between \$10^{71}\$ and \$10^{100}\$ nats, against
 \$10^{122}\$ for the observed cosmos, so they still win the count by
-\$e^{10^{122}-D}\$ in an ensemble that reaches equilibrium. The arrow turns out
+\$ e^{10^{122}-D} \$ in an ensemble that reaches equilibrium. The arrow turns out
 to be the Past Hypothesis restated as a condition on observers. The only
 derived suppression that remains is a finite lifetime, as in vacuum energy
 sequestering.[^1][^2]
@@ -186,6 +186,7 @@ the theory.
    favors the shared-clock algebras, but does not derive that choice.[^8]
 4. The off-shell Euclidean path integral with \$\Lambda\$ and \$\lambda\$
    integrated, which none of the checks above examines.
+
 
 ## References
 

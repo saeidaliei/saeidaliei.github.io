@@ -1,6 +1,6 @@
 ---
 title: "Is God a Type III Mind?"
-date: 2026-11-30
+date: 2026-11-30T10:00:00Z
 ---
 
 *What would the mind of God look like mathematically?*
@@ -47,7 +47,7 @@ algebra. But the interesting question is what happens in the infinite limit.
 The answer depends on the structure of cognitive growth. In the growth models
 that were considered, different patterns lead to different von Neumann algebra types.
 Some produce Type I, others Type II\$_1\$ or Type III\$_\lambda\$. With sufficiently
-rich, non-lattice growth, the limit can be Type III\$_1\$.
+rich, non-lattice growth, the limit can be Type III\$ _1 \$.
 
 This last possibility is particularly interesting because it is associated
 with a continuous modular structure rather than a discrete set of modular
