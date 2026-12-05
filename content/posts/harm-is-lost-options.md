@@ -1,5 +1,5 @@
 ---
-title: "Harm is Lost Options and Freedom is What Survives a Change of Values"
+title: "Harm Is Lost Options and Freedon is What Survives a Change of Values"
 date: 2026-12-05
 ---
 
@@ -19,7 +19,7 @@ The claim is:
 > and needs no values, one depends on whose values, and the gap between them
 > is where the interesting questions live.**
 
-This is a conceptual note with small numerical checks on
+A word on status. This is a conceptual note with small numerical checks on
 first-stage test worlds. It does not settle what to value, and nothing in it
 involves or decides whether any system feels anything.
 
@@ -182,8 +182,19 @@ What the framework can host instead is a combination: aggregate welfare with a
 power mean, subject to a floor on everyone's options and a ceiling on forced
 suffering. How hard each constraint binds is then a parameter, and in principle
 it could be inferred from choices that trade suffering against benefit, the way
-the dial of the average was inferred earlier. **This is a proposal. It is not
-built.**
+the dial of the average was inferred earlier.
+
+That combination has since been built: the score is the log of the power mean of
+welfare, minus a price on forced suffering, minus a price on option loss.
+Simulated agents with known prices chose between acts in random worlds, and the
+prices were fitted back. Two predictions failed. With natural pairs of acts,
+welfare, suffering and option loss move together (correlations near -0.85), so
+about 1,000 choices were needed before both prices were within 50% of the truth
+for two thirds to three quarters of the agents. Pairs chosen to force a
+trade-off lifted that to 93-95%. The suffering price was not the hardest
+parameter, the power-mean exponent was, and the two prices were confounded with
+each other (error correlation 0.69). The agents were simulated and followed the
+model exactly.
 
 ## 7. Back to the quantifier
 
@@ -207,7 +218,48 @@ universals of the last post, so everything difficult about certifying good
 applies again. It is hard to find, expensive to check, and uncertifiable in the
 open case.
 
-## 8. What this does and does not claim
+## 8. One failure is the end of a line
+
+The previous post treated "one failure suffices" as a property of an existential
+quantifier. It is better seen as the endpoint of a line, in the way that "look
+only at the worst-off" is the endpoint of the power means for welfare. Give each
+of \$n\$ agents a harm between 0 and 1, where 1 is total failure, and score the
+situation by the power mean of the harms with exponent \$q\$. At infinity this
+is the maximum: a single total failure makes the whole situation fully bad. At
+\$q=1\$ it is mean harm. In between, the other agents dilute the failure, and
+the dilution has an exact form: one total failure among \$n\$ agents, everyone
+else unharmed, scores \$n^{-1/q}\$. With twenty agents that is 0.05 at \$q=1\$,
+0.55 at \$q=5\$, 0.86 at \$q=20\$ and exactly 1 at infinity.
+
+The exponent also has an operational reading. Someone who is indifferent between
+one total failure and a uniform mild harm \$m\$ on everyone holds
+\$q = \ln n / \ln(1/m)\$, and someone for whom no mild harm balances a failure
+holds that one failure suffices. Aggregating survival instead of harm gives a
+dual family that agrees with this one only at the endpoints; in between it
+ranked 2-3% of random profile pairs differently, small but real.
+
+On simulated choosers, \$q\$ is recovered well from designed pairs of the form
+one failure against a uniform mild harm: the error in log \$q\$ was 0.02 to 0.15
+after 200 choices for \$q\$ up to 5. Near the extreme it is nearly
+unidentifiable. At \$q=20\$ the error was still 0.24 after 800 choices, against
+0.02 at \$q=1\$, because telling a very high \$q\$ from the maximum needs
+choices in a thin band of harm levels. The stance is easy to state and hard to
+confirm from behaviour.
+
+The three harm layers can supply the per-agent harm. Each becomes a fraction
+between 0 and 1: the share of an agent's futures removed, the share of its own
+value range lost, and the share of avoidable suffering made unavoidable. Over
+1,200 acts and six agents, harm was sparse, and which layer defines failure
+mattered more than the exponent. Rankings of acts by structural and by valued
+harm agreed at 0.78 at every \$q\$ tested. Of the acts that removed at least
+half of some agent's futures, 17% left every agent's valued harm under 0.1:
+failures that exist in the structure of the world and are invisible to the
+person. So "one failure suffices" depends on a decision made before the
+exponent: whose judgment of failure counts, the world's structure or the
+person's own values. One of four predictions failed, and the acts mostly harmed
+a single agent, which means the exponent itself was barely tested.
+
+## 9. What this does and does not claim
 
 It does **not** claim:
 
@@ -221,6 +273,8 @@ It does **not** claim:
   agents were optimal, the worlds were small and deterministic, and the values
   were drawn from one distribution. The measured rates depend on that
   distribution. These are one run with no confidence intervals.
+- that people aggregate harm along this line. The choosers were simulated and
+  the harm profiles synthetic or toy-scale.
 - that the reference point "before the act" is right. Harm by omission, and harm
   relative to what someone was owed, need a baseline that this setup does not
   have.
@@ -231,18 +285,16 @@ It does claim something narrower:
 > about individuals. Everything that distinguishes one agent from another sits
 > in the part that needs their values.**
 
-## 9. What to build next
+## 10. What to build next
 
-The natural next step is the constrained aggregate from section 6: a power mean
-of welfare under a floor on options and a ceiling on suffering, with the
-strength of each constraint inferred from choices. The prediction to write down
-in advance is that inferring a suffering ceiling will be much harder than
-inferring the average's dial, because the choices that reveal it, trading agony
-for benefit, are rare in any realistic data. Confidence is low.
-
-The harder test is the one the current worlds cannot run: learned agents, in
-worlds where other agents are present, where "someone's options" and "someone
-else's options" can collide.
+The most useful change to the experiments is acts that harm several agents
+unevenly, since the current ones mostly harm one and so hardly test the
+exponent. After that comes measuring harm in real choices, where the same
+questions can be asked of people: whether they treat one failure as outweighing
+mild harm to everyone, and which layer they mean by failure. The harder test is
+the one the current worlds cannot run: learned agents, in worlds where other
+agents are present, where "someone's options" and "someone else's options" can
+collide.
 
 Bad is cheap to demonstrate. What this exercise adds is a partial answer to
 *what* is being demonstrated: the part that holds for everyone is lost doors,
