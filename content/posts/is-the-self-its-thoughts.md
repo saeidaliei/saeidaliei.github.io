@@ -1,5 +1,5 @@
 ---
-title: "Is the Self Its Thoughts?"
+title: "Is The Self Its Thoughts?"
 date: 2026-12-06
 ---
 
