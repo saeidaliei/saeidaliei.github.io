@@ -1,6 +1,6 @@
 ---
 title: "Conscious and Unconscious: Two Kinds of What Cannot Be Reported"
-date: 2026-12-06T13:00:00
+date: 2026-12-06
 ---
 
 Much of what a brain does never reaches report. Stimuli too brief or too weak to
