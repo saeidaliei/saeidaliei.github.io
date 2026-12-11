@@ -1,5 +1,5 @@
 ---
-title: "What Do We Do With the Free Time? Humans and Superintelligence"
+title: "What Will We Do With the Free Time? Humans and Superintelligence"
 date: 2026-12-09T00:05:00
 ---
 
