@@ -1,6 +1,6 @@
 ---
 title: "On Escapisim"
-date: 2026-12-12T00:03:00
+date: 2026-12-12T00:02:00
 ---
 
 Escapism, in the sense examined here, is mental: attention, imagination or
