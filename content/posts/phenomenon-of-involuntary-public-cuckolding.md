@@ -1,6 +1,7 @@
 ---
 title: "The Phenomenon of Involuntary Public Cuckolding"
 date: 2026-12-12
+draft: true
 ---
 
 Cuckolding ordinarily presumes a couple: there is a marriage, and it is
